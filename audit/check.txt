@@ -1,0 +1,30 @@
+GEC selections, distinct, exact pairs 24 10 26
+Figure 2 (length, pairs) [(2, 31), (3, 73), (4, 39), (5, 3), (6, 1), (38, 2), (40, 1), (41, 1), (45, 1), (46, 1)]
+Historical max and thresholds where pair count changes 46 [(10, 6), (39, 4), (41, 3), (42, 2), (46, 1)]
+RFC max 6
+10-window comparisons / 10^10 (iid digits) 3.32385e-05
+subsequence d True
+longest common subsequence 58 1275552191113212300012030439187146164646146646466749494799
+subsequence k False
+longest common subsequence 56 12725565216523985789236956265265265235675811949404040041
+k last 46 bits 52742611348329 52742611348332 xor 5
+secp160r1 U priv Counter({'ds,U': 9, 'denc,U': 2})
+secp160r1 V priv Counter({'ds,V': 9, 'denc,V': 2, 'de,V': 1})
+secp160r1 2nd U Counter({'de,U': 10, 'de': 1})
+secp160r1 2nd V Counter({'de,V': 6, 'de': 1})
+sect163k1 U priv Counter({'de,U': 17, 'de,V': 2, 'de': 2})
+sect163k1 V priv Counter({'de,V': 10, 'de': 2})
+sect163k1 2nd U Counter({'': 19})
+sect163k1 2nd V Counter({'': 21})
+X963 lines 114 114
+paired uniform 1..n-1, 50000 draws, decimal and hex exceedances
+J.2.1 d [22, 1]
+J.2.1 x [50000, 50000]
+J.2.2 d [57, 7]
+J.2.2 x [50000, 15537]
+J.3.1 d [363, 0]
+J.3.1 x [10413, 50000]
+J.3.2 d [0, 0]
+J.3.2 x [3407, 50000]
+18 matched length max tails out of 2000 [(6, 615), (7, 60), (8, 9), (9, 0)]
+39 matched length max tails out of 2000 [(6, 1959), (7, 637), (8, 79), (9, 2)]

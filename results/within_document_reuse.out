@@ -1,0 +1,21 @@
+Exact within-document reuse (same scalar in more than one example):
+
+  secp160r1 private key ...7572676710  x3
+      3.1:ECAES:dV, 4.1:ECDH:dV, 5.1:ECMQV:d1;V
+  secp160r1 nonce       ...6283736794  x2
+      2.1:ECDSA:k, 3.1:ECAES:k
+  secp160r1 private key ...4587084162  x3
+      2.1:ECDSA:dU, 4.1:ECDH:dU, 5.1:ECMQV:d1;U
+  sect163k1 private key ...9530834326  x5
+      3.2:ECAES:dV, 3.3:ECAES:dV, 4.2:ECDH:dV, 4.3:ECDH:dV, 5.2:ECMQV:d1;V
+  sect163k1 private key ...4949479949  x4
+      2.2:ECDSA:dU, 4.2:ECDH:dU, 4.3:ECDH:dU, 5.2:ECMQV:d1;U
+  sect163k1 nonce       ...9404040044  x3
+      2.2:ECDSA:k, 3.2:ECAES:k, 3.3:ECAES:k
+
+Total exactly-equal selection pairs: 26
+Distinct scalar values: 10 across 24 selections
+
+Nonce k reused across different protocols:
+  secp160r1 k ...83736794  ->  ECAES, ECDSA
+  sect163k1 k ...04040044  ->  ECAES, ECDSA

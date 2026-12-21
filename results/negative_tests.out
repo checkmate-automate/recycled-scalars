@@ -1,0 +1,8 @@
+(1) Irrational-constant check (>= 8 shared digits would print):
+    none
+
+(2) Embedded-ASCII check (printable run >= 4 bytes would print):
+    none at this threshold
+
+(3) Seed-relation check (cores vs curve SEED decimals, >= 6 shared digits):
+    none at this threshold

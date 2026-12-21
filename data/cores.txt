@@ -1,0 +1,30 @@
+# Two shared decimal blocks ("cores") across the binary-field ECDSA example
+# scalars of ANSI X9.62-1998 Annex J and Certicom GEC 2 (sect163k1).
+#
+# These are descriptive alignments found after inspection: each example scalar
+# CAN BE REPRESENTED as one core with a prefix, a suffix and (in X9.62 J.2.2)
+# one internal insertion. This does not prove a master string ever existed as a
+# standalone artifact, nor fix an editing order -- the verified claim is the
+# relationship, not a production process.
+#
+# The core appears uninterrupted in X9.62 J.2.1 and GEC 2 sect163k1; in the
+# X9.62 J.2.2 examples it is interrupted by one insertion (a subsequence there,
+# not a contiguous substring). It is never truncated.
+
+d_core = 3212300012030439187146164646146646466749494799    # 46 digits (private key)
+k_core = 652398578923695626526526523567581194940404004     # 45 digits (ephemeral scalar)
+
+# Verified decompositions (see code/master_cores.py):
+#   X9.62 J.2.1 d = 127555219111 + d_core
+#   X9.62 J.2.2 d = 145642755521911534651 + d_core(with 7534 after core digit 8) + 0
+#   GEC 2 sect163k1 d = 5 + d_core + 49
+#   X9.62 J.2.1 k = 154272556521 + k_core + 1
+#   X9.62 J.2.2 k = 17127872556521 + k_core(with 672 after core digit 5) + 1670216363
+#   GEC 2 sect163k1 k = 93 + k_core + 4
+#
+# Beyond the shared core: the entire 58-digit J.2.1 private key is a subsequence
+# (in order) of the 72-digit J.2.2 private key, and 56 of the 58 digits of the
+# J.2.1 ephemeral scalar likewise survive in order in the J.2.2 one.
+
+d_insertion = 7534    # X9.62 J.2.2 private key, after core digit 8
+k_insertion = 672     # X9.62 J.2.2 ephemeral scalar, after core digit 5

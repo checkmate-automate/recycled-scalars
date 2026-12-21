@@ -1,0 +1,4 @@
+Sections 3.2 and 3.3 have different printed Z values: True
+Section 3.1 printed EM values agree: True
+Section 3.1 printed tags differ: True
+Section 3.2 printed tags differ: True

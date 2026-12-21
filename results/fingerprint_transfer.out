@@ -1,0 +1,3 @@
+RFC comparison corpus: 39 scalars, 741 pairs
+Longest shared decimal substring across all pairs: 6 digits
+  RFC4754:P384:k ~ RFC5114:P384:A: '910898'

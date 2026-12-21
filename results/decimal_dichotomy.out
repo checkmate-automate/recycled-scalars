@@ -1,0 +1,10 @@
+Repeated-decimal-trigram hits out of 20000 draws uniform in [1,n-1] (chosen d,k vs computed r,s); p=(hits+1)/(trials+1):
+
+example         d (chosen)        k (chosen)      r (computed)      s (computed)
+J.2.1           7 (0.040%)        0 (0.005%)   15143 (75.716%)  20000 (100.000%)
+J.2.2          22 (0.115%)        0 (0.005%)  20000 (100.000%)   13273 (66.367%)
+J.3.1         141 (0.710%)        0 (0.005%)   15096 (75.481%)   15096 (75.481%)
+J.3.2           0 (0.005%)        0 (0.005%)   13161 (65.807%)     1984 (9.925%)
+
+Chosen d, k sit in the decimal tail; computed r, s do not. The
+representation control (decimal vs hex) is in representation_dichotomy.py.

@@ -1,0 +1,25 @@
+=== ISO/IEC 14888-3:1998 identities: each value == the X9.62 value ===
+  X9.62 J.2.1 d -> ISO signature key X: True
+  X9.62 J.2.1 k -> ISO randomiser K   : True
+  X9.62 J.3.1 d -> ISO signature key X: True
+  X9.62 J.3.1 k -> ISO randomiser K   : True
+
+=== X9.63-2001 reuse: each reused value is a GEC 2 scalar ===
+  GEC 2 secp160r1 U private key  (decimal) -> X9.63 static; encryption-ephemeral           x11  (is GEC2 value: True)
+  GEC 2 secp160r1 V private key  (decimal) -> X9.63 static; ephemeral; encryption-ephemeral x12  (is GEC2 value: True)
+  GEC 2 secp160r1 second U       (decimal) -> X9.63 ephemeral                              x11  (is GEC2 value: True)
+  GEC 2 secp160r1 second V       (decimal) -> X9.63 ephemeral                              x 7  (is GEC2 value: True)
+  GEC 2 sect163k1 U private key  (decimal) -> X9.63 ephemeral                              x21  (is GEC2 value: True)
+  GEC 2 sect163k1 V private key  (decimal) -> X9.63 ephemeral                              x12  (is GEC2 value: True)
+  GEC 2 sect163k1 second U       (hex    ) -> X9.63 static                                 x19  (is GEC2 value: True)
+  GEC 2 sect163k1 second V       (hex    ) -> X9.63 static                                 x21  (is GEC2 value: True)
+
+  8 of 10 distinct GEC 2 values recur in X9.63; 114 occurrences in total.
+  The two absent are the ECDSA/ECAES nonces.
+  Per-occurrence locations: data/x963_occurrences.csv (line numbers in the X9.63-2001 text; the standard itself is not redistributed).
+
+=== transitive core ===
+  46-digit d-core -> GEC 2 sect163k1 U -> X9.63 (verbatim): True
+  X9.62 / ISO 14888-3  ->  GEC 2  ->  X9.63
+
+ALL LINEAGE VALUES CONSISTENT

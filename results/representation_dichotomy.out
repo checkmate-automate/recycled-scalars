@@ -1,0 +1,7 @@
+Repeated-trigram upper-tail fraction p=(hits+1)/(trials+1), 50000 draws uniform in [1,n-1], each scored in both bases.
+
+example        d dec       k dec       d hex       k hex
+J.2.1         0.046%      0.004%     100.00%     100.00%
+J.2.2         0.116%      0.016%     100.00%      31.08%
+J.3.1         0.728%      0.002%      20.83%     100.00%
+J.3.2         0.002%      0.002%       6.82%     100.00%

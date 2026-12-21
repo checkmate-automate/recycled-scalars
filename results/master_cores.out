@@ -1,0 +1,15 @@
+Shared decimal substrings >= 10 digits across 18 distinct scalars (153 pairs):
+
+   46  X962 J.2.1 d           ~ GEC2 sect163k1 ...479949  3212300012030439187146164646146646466749494799
+   45  X962 J.2.1 k           ~ GEC2 sect163k1 ...040044  652398578923695626526526523567581194940404004
+   41  X962 J.2.1 k           ~ X962 J.2.2 k            85789236956265265265235675811949404040041
+   40  X962 J.2.2 k           ~ GEC2 sect163k1 ...040044  8578923695626526526523567581194940404004
+   38  X962 J.2.2 d           ~ GEC2 sect163k1 ...479949  12030439187146164646146646466749494799
+   38  X962 J.2.1 d           ~ X962 J.2.2 d            12030439187146164646146646466749494799
+  total edges >= 10: 6
+
+Single-insertion restoration in X9.62 J.2.2:
+  deleting '7534' from J.2.2 d restores the full 46-digit core: True
+  deleting '672' from J.2.2 k restores the full 45-digit core: True
+
+Null (random 55-digit pairs): mean longest shared run 3.16, 99th pct 5, max 7

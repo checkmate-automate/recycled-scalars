@@ -1,0 +1,2 @@
+GEC 2 points recomputed as Q = d*G: 24 verified, 0 mismatched, 0 without coordinates.
+All printed public points reproduce from the private scalar (from-scratch, stdlib).
