@@ -1,0 +1,24 @@
+{
+  "title": "Recycled Secrets: verification scripts and data for shared decimal structure in early elliptic-curve standards",
+  "upload_type": "software",
+  "description": "Reproducible verification package for the note \"Recycled Secrets: Shared Decimal Structure in Early Elliptic-Curve Standards.\" Contains the worked-example scalars from ANSI X9.62, ISO/IEC 14888-3, GEC 2 and ANSI X9.63, Python scripts (standard library only) that re-verify all six ECDSA signature equations and reconstruct all 24 GEC 2 public points as Q = dG, the matched-null statistical analyses, and an independent audit script. See the accompanying paper on the IACR Cryptology ePrint Archive.",
+  "creators": [
+    { "name": "Monks, Ashok" }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "elliptic curve cryptography",
+    "ECDSA",
+    "standards",
+    "X9.62",
+    "GEC 2",
+    "worked examples",
+    "test vectors",
+    "provenance",
+    "nonce"
+  ],
+  "related_identifiers": [
+    { "relation": "isSupplementTo", "scheme": "url", "identifier": "https://github.com/checkmate-automate/recycled-scalars" }
+  ]
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Recycled Secrets: verification scripts and data for shared decimal structure in early elliptic-curve standards"
+abstract: "Reproducible verification package for the note 'Recycled Secrets: Shared Decimal Structure in Early Elliptic-Curve Standards'. Re-verifies all six ECDSA signature equations, reconstructs all 24 GEC 2 public points, and reproduces the statistical analyses, using the Python standard library alone."
+type: software
+authors:
+  - family-names: Monks
+    given-names: Ashok
+license: MIT
+repository-code: "https://github.com/checkmate-automate/recycled-scalars"
+date-released: 2026-12-21
+keywords:
+  - elliptic curve cryptography
+  - ECDSA
+  - standards
+  - X9.62
+  - GEC 2
+  - worked examples
+  - test vectors
+  - provenance
+  - nonce
